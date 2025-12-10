@@ -9,7 +9,7 @@ const Search = ({ searchTerm, setSearchTerm }) => {
         <input
           type="text"
           placeholder="Search through thousands of movies"
-          value=""
+          value={searchTerm}
           id=""
           onChange={(event) => setSearchTerm(event.target.value)}
         />
